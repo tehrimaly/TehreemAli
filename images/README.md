@@ -11,7 +11,7 @@
    <img src="images/tehreem.jpg" alt="Tehreem Ali">
    ```
 
-3. In `about.html`, find the `about-portrait-placeholder` div and replace it with:
+3. In `index.html`, find the `about-portrait-placeholder` div and replace it with:
    ```html
    <img src="images/tehreem.jpg" alt="Tehreem Ali">
    ```
