@@ -446,6 +446,47 @@
       </div>
     </div>
 
+    <!-- FlyRank ML Capstone -->
+    <div class="proj-card proj-card--light reveal" data-category="ai">
+      <div class="proj-thumb">
+        <svg viewBox="0 0 640 180" xmlns="http://www.w3.org/2000/svg" style="background:#0a0f0a;">
+          <rect width="640" height="180" fill="#0a0f0a"/>
+          <g stroke="rgba(48,209,88,.06)" stroke-width="1">
+            <line x1="0" y1="45" x2="640" y2="45"/><line x1="0" y1="90" x2="640" y2="90"/><line x1="0" y1="135" x2="640" y2="135"/>
+          </g>
+          <!-- Precision bar comparison -->
+          <text x="30" y="30" fill="rgba(48,209,88,.6)" font-size="9" font-family="monospace">Precision@50 vs base rate</text>
+          <rect x="30" y="60" width="90" height="16" rx="3" fill="rgba(255,255,255,.08)"/>
+          <text x="125" y="72" fill="rgba(255,255,255,.4)" font-size="9" font-family="monospace">54.2% base rate</text>
+          <rect x="30" y="85" width="130" height="16" rx="3" fill="rgba(48,209,88,.5)"/>
+          <text x="165" y="97" fill="rgba(48,209,88,.9)" font-size="9" font-family="monospace">78% model precision</text>
+          <text x="30" y="130" fill="rgba(255,255,255,.9)" font-size="20" font-weight="bold" font-family="system-ui">FlyRank ML Capstone</text>
+          <text x="30" y="150" fill="rgba(255,255,255,.25)" font-size="8" font-family="monospace">XGBoost · DuckDB · Content Opportunity Scoring</text>
+          <rect x="480" y="20" width="130" height="22" rx="4" fill="rgba(48,209,88,.08)" stroke="rgba(48,209,88,.3)" stroke-width=".5"/>
+          <text x="545" y="34" text-anchor="middle" fill="rgba(48,209,88,.7)" font-size="9" font-family="monospace">30K-row dataset</text>
+        </svg>
+      </div>
+      <div class="proj-head">
+        <div>
+          <h3>FlyRank ML Capstone</h3>
+          <p style="margin-bottom:0;margin-top:6px;color:var(--fog);font-size:14px;">Machine Learning · Content Strategy · XGBoost</p>
+        </div>
+        <span class="proj-ver">78% Precision@50</span>
+      </div>
+      <p>An action-scoring system that ranks content refresh opportunities for SEO teams, built during my FlyRank ML Engineering internship. Uses XGBoost trained on a 30,000-row content performance dataset, with leakage-safe data contracts built in DuckDB over Hugging Face Parquet sources.</p>
+      <div class="tags">
+        <span class="tag">XGBoost</span><span class="tag">DuckDB</span><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span>
+      </div>
+      <div class="proj-meta-row">
+        <div class="proj-metric"><span class="metric-val">78%</span><span class="metric-label">precision@50</span></div>
+        <div class="proj-metric"><span class="metric-val">30K</span><span class="metric-label">rows scored</span></div>
+        <div class="proj-metric"><span class="metric-val">54.2%</span><span class="metric-label">base rate beaten</span></div>
+      </div>
+      <div class="proj-links">
+        <a href="https://github.com/tehrimaly" target="_blank" rel="noopener" class="btn--text">GitHub →</a>
+      </div>
+    </div>
+
   </div>
 </section>
 
